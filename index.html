@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thai Spice</title>
+    <link rel="stylesheet" href="https://mir-s3-cdn-cf.behance.net/project_modules/1400/d48b62150215749.62f58e778fc8a.jpg" alt="Description of the image">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!-- ================= NAVBAR ================= -->
+    <nav class="navbar">
+        <div class="container nav-container">
+
+            <!-- Logo -->
+            <a href="#" class="logo">TS<span>.</span></a>
+            
+            <!-- Navigation links -->
+            <ul class="nav-list">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">Our Story</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <!-- Desktop actions -->
+            <div class="nav-actions">
+
+                <!-- Book table button -->
+                <a href="#contact" class="btn btn-sm primary">Book a Table</a>
+
+                <!-- Mobile navigation toggle -->
+                <button class="mobile-nav-toggle" aria-label="Toggle navigation">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+    <!-- ================= MAIN CONTENT ================= -->
+    <main>
+
+        <!-- ================= HERO SECTION ================= -->
+        <section class="hero" id="home">
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content container">
+                <span class="hero-badge">Est. 2000</span>
+                <h1 class="hero-title">vibrant culinary tradition, <br>complex balance</h1>
+                <p class="hero-subtitle">
+                    The Secret to Cooking Like a Thai.
+                </p>
+
+                <!-- Hero buttons -->
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn primary">Explore Menu</a>
+                    <a href="#about" class="btn outline">Our Story</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= ABOUT SECTION ================= -->
+        <section id="about" class="section about reveal">
+            <div class="container">
+                <div class="about-grid">
+
+                    <!-- About image -->
+                    <div class="about-image-wrapper">
+                        <img src="https://th.bing.com/th/id/OIP.q6bjy7csEiwfmepBx31pXgHaE8?w=257&h=180&c=7&r=0&o=7&cb=defcache2&pid=1.7&rm=3&defcache=1"
+                             alt="Exquisite Dish"
+                             class="main-img">
+
+                        <!-- Experience badge -->
+                        <div class="experience-badge">
+                            <span class="num">15+</span>
+                            <span class="txt">Years of<br>Excellence</span>
+                        </div>
+                    </div>
+
+                    <!-- About text -->
+                    <div class="about-text">
+                        <span class="sub-heading">A Bite of Pure Joy</span>
+                        <h2 class="section-title">Our Culinary Journey</h2>
+                        <p>
+                            Delicious Bites is dedicated to serving fresh, hygienic, and flavorful dishes made from quality ingredients.
+                        </p>
+                        <p>
+                            Located in the heart of Mumbai, we pride ourselves on exceptional service and a warm atmosphere.
+                        </p>
+                        <a href="#menu" class="btn-text">
+                            Discover our specialties <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <!-- ================= MENU SECTION ================= -->
+        <section id="menu" class="section-light reveal">
+            <div class="container">
+
+                <!-- Section header -->
+                <div class="section-header">
+                    <span class="sub-heading">Selection</span>
+                    <h2 class="section-title">From Our Kitchen</h2>
+                </div>
+
+                <!-- Search input -->
+                <div class="menu-search">
+                    <input 
+                        type="text" 
+                        id="searchInput" 
+                        placeholder="Search dishes..."
+                        aria-label="Search menu"
+                    />
+                </div>
+
+                <!-- Category filters -->
+                <div class="filter-group">
+                    <button class="filter-btn active" data-category="all">all dishes</button>
+                    <button class="filter-btn" data-category="starter">starter</button>
+                    <button class="filter-btn" data-category="main">maincourse</button>
+                    <button class="filter-btn" data-category="dessert">dessert</button>
+                </div>
+
+                <!-- Menu items container (JS renders here) -->
+                <div class="menu-grid" id="menuContainer"></div>
+                
+
+            </div>
+        </section>
+
+        <!-- ================= ORDER MODAL ================= -->
+    <div class="modal" id="orderModal">
+        <div class="modal-content order-modal">
+
+            <!-- Close modal -->
+            <button class="modal-close" id="closeOrder">&times;</button>
+
+            <!-- Selected item details -->
+            <h2 class="order-title" id="orderItemName"></h2>
+            <p class="order-price" id="orderItemPrice"></p>
+
+            <!-- Quantity controls -->
+            <div class="quantity-control">
+                <button class="qty-btn" id="decreaseQty">−</button>
+                <input type="number" id="orderQty" value="1" min="1" />
+                <button class="qty-btn" id="increaseQty">+</button>
+            </div>
+
+            <!-- Add to cart -->
+            <button class="btn primary full-width">Add to Cart</button>
+        </div>
+    </div>
+
+         <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <div class="container footer-grid">
+
+            <!-- Brand info -->
+            <div class="footer-brand">
+                <h2 class="logo">TC<span>.</span></h2>
+                <p>Every bite is a story, Every moment is in 2026.</p>
+
+                <!-- Social icons -->
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+
+            <!-- Footer links -->
+            <div class="footer-links">
+                <h4>Explore</h4>
+                <a href="#about">About Us</a>
+                <a href="#menu">Menu</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#contact">Reservations</a>
+            </div>
+
+            <!-- Contact info -->
+            <div class="footer-contact" id="contact">
+                <h4>Visit Us</h4>
+                <p><i class="fas fa-map-marker-alt"></i> Delhi,India</p>
+                <p><i class="fas fa-phone"></i> +91 234556777</p>
+                <p><i class="fas fa-envelope"></i> ThaiSpice@gmail.com</p>
+            </div>
+
+        </div>
+
+        <!-- Footer bottom -->
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Delicious Bites. Designed with Excellence.</p>
+            </div>
+        </div>
+    </footer>
+    <!-- ================= BOOK TABLE MODAL ================= -->
+        <section>
+            <div class="modal" id="bookTableModal">
+                <div class="modal-content">
+
+                    <!-- Close modal -->
+                    <button class="modal-close" id="closeBookTable">&times;</button>
+
+                    <h2>Book a Table</h2>
+
+                    <!-- Booking form -->
+                    <form class="booking-form">
+                        <input type="text" placeholder="Full Name" required />
+                        <input type="tel" placeholder="Phone Number" required />
+                        <input type="date" required />
+                        <input type="time" required />
+
+                        <select required>
+                            <option value="">Guests</option>
+                            <option>1</option>
+                            <option>2</option>
+                            <option>4</option>
+                            <option>6+</option>
+                        </select>
+
+                        <button type="submit" class="btn primary">Confirm Booking</button>
+                    </form>
+                    <!-- ================= ORDER MODAL ================= -->
+    <div class="modal" id="orderModal">
+        <div class="modal-content order-modal">
+
+            <!-- Close modal -->
+            <button class="modal-close" id="closeOrder">&times;</button>
+
+            <!-- Selected item details -->
+            <h2 class="order-title" id="orderItemName"></h2>
+            <p class="order-price" id="orderItemPrice"></p>
+
+            <!-- Quantity controls -->
+            <div class="quantity-control">
+                <button class="qty-btn" id="decreaseQty">−</button>
+                <input type="number" id="orderQty" value="1" min="1" />
+                <button class="qty-btn" id="increaseQty">+</button>
+            </div>
+
+            <!-- Add to cart -->
+            <button class="btn primary full-width">Add to Cart</button>
+        </div>
+    </div>
+    <!--==============DESIGNER INTRO MODAL================-->
+<div class="modal" id="desginerModal">
+    <div class="modal-content designer-modal">
+
+        <!---Close button-->
+        <button class="modal-close" id="closeDesignModal">&times;</button>
+
+        <!---------Designer image------>
+        <img
+        src="assets/images/designer.jpg"
+        alt="website Designer"
+        class="designer-img"
+        />
+        <!-------Designer message--->
+        <h2 class="designer-title">Hello</h2>
+        <p class="designer-text">
+            I,<strong>Samiksha Salokhe</strong>,proudly designed and develop ed this website with passion, creativity, and clean 
+            >
+            
+        </p>
+    </div>
+</div>                    
+
+                </div>
+            </div>
+        </section>
+</main>
+</body>
+<script type="module" src="js/script.js"></script>
+</html>

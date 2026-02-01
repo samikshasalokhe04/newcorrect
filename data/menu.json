@@ -1,0 +1,120 @@
+[
+    {
+        "id":1,
+        "name":"Thai Garlic Prawns",
+        "category":"starter",
+        "price":700,
+        "description":"Prawns fried with generous amount of garlic with pepper",
+        "image":"assets/images/starter1.jpg"
+    },
+    {
+        "id":2,
+        "name":"Thai spring rolls",
+        "category":"starter",
+        "price":450,
+        "description":"traditional fried spring rolls,fresh,light,colorful",
+        "image":"assets/images/starter2.jpg"
+    },
+    {
+        "id":3,
+        "name":"Chicken satay",
+        "category":"starter",
+        "price":990,
+        "desciption":"chicken pieces threaded onto skewers and grilled",
+        "image":"assets/images/starter3.jpg"
+    },
+    {
+        "id":4,
+        "name":"Thai Bean Sprout Salad",
+        "category":"starter",
+        "price":870,
+        "description":"glass noodles mixed with beans crisp vegetables ",
+        "image":"assets/images/starter4.jpg"
+    },
+
+     {
+        "id":5,
+        "name":"Thai Curry",
+        "category":"main",
+        "price":1050,
+        "description":"fresh green vegetable curry with sticky rice ,spicy",
+        "image":"assets/images/maincourse1.jpg"
+    },
+
+     {
+        "id":6,
+        "name":"Chicken Curry",
+        "category":"main",
+        "price":750,
+        "description":"classic curry with boil chicken ,mixed in coconut milk  ",
+        "image":"assets/images/maincourse2.jpg"
+    },
+ {
+        "id":7,
+        "name":"Khao Soi",
+        "category":"main",
+        "price":1200,
+        "description":"rich coconut milk broth with noodles,crisp vegetables and beef",
+        "image":"assets/images/maincourse3.jpg"
+    },
+ {
+        "id":8,
+        "name":"Pad Thai",
+        "category":"main",
+        "price":1550,
+        "description":"stir-fried noodles with shrimp,eggs,balanced of sweet and spicy ",
+        "image":"assets/images/maincourse4.jpg"
+    },
+ {
+        "id":9,
+        "name":"Shrimp Pad Thai",
+        "category":"main",
+        "price":900,
+        "description":"traditional red,sour shrimp and mushrooms spicy soup ",
+        "image":"assets/images/maincourse5.jpg"
+    },
+
+ {
+        "id":10,
+        "name":"Seafood Noodles",
+        "category":"main",
+        "price":790,
+        "description":"classic shrimp fried with noodles and vegetables,mushrooms ",
+        "image":"assets/images/maincourse6.jpg"
+    },
+     {
+        "id":11,
+        "name":"mango rice",
+        "category":"desserts",
+        "price":680,
+        "description":"classic sticky mango rice ",
+        "image":"assets/images/dessert1.jpg"
+    },
+
+ {
+        "id":12,
+        "name":"Thai Banana Pancakes",
+        "category":"desserts",
+        "price":650,
+        "description":"pan fried golden brown pancake with condensed milk ",
+        "image":"assets/images/dessert2.jpg"
+    },
+ {
+        "id":13,
+        "name":"Kuai Buat chi",
+        "category":"desserts",
+        "price":450,
+        "description":"classic dessert simmering bananas mixed coconut milk ",
+        "image":"assets/images/dessert3.jpg"
+    },
+ {
+        "id":14,
+        "name":"Tako",
+        "category":"desserts",
+        "price":760,
+        "description":"soft sticky base with sago and creamy coconut cream topping ",
+        "image":"assets/images/dessert4.jpg"
+    }
+
+
+]
